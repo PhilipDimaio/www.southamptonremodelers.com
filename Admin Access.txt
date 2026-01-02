@@ -1,0 +1,266 @@
+Name :  Deepak Kumar
+
+
+ Id-  a.globalsquares@gmail.com
+
+Please share your Website  Full Admin Access here for the update ON-page SEO work
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Southampton Remodelers | Luxury Home Renovations & Design-Build</title>
+    <meta name="description" content="Southampton Remodelers specializes in high-end home renovations across Southampton and East Hampton townships. Exceptional craftsmanship from Sagaponack to Montauk.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #fcfcfc; color: #1a1a1a; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80'); height: 80vh; background-size: cover; background-position: center; }
+    </style>
+</head>
+<body>
+
+    <nav class="flex justify-between items-center px-10 py-6 absolute w-full z-10 text-white">
+        <div class="text-2xl font-bold tracking-widest uppercase">Southampton Remodelers</div>
+        <div class="hidden md:flex space-x-8 uppercase text-sm tracking-widest">
+            <a href="#services" class="hover:underline">Services</a>
+            <a href="#portfolio" class="hover:underline">Portfolio</a>
+            <a href="#contact" class="hover:underline font-bold">Inquiry</a>
+        </div>
+    </nav>
+
+    <header class="hero-gradient flex items-center justify-center text-center text-white px-4">
+        <div>
+            <h1 class="text-5xl md:text-7xl mb-6">Exceptional Living in the Hamptons</h1>
+            <p class="text-lg md:text-xl font-light max-w-2xl mx-auto mb-10">Luxury Home Remodeling & Design-Build Services for Southampton, East Hampton, and Beyond.</p>
+            <a href="#contact" class="border border-white px-10 py-4 uppercase text-xs tracking-[0.2em] hover:bg-white hover:text-black transition duration-300">Start Your Project</a>
+        </div>
+    </header>
+
+    <section id="portfolio" class="py-24 px-6 md:px-20 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl mb-4">Transformations</h2>
+            <div class="w-20 h-px bg-black mx-auto"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12">
+            <div class="group cursor-pointer">
+                <div class="relative overflow-hidden mb-4">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" alt="Kitchen Before" class="w-full grayscale hover:grayscale-0 transition duration-500">
+                    <span class="absolute top-4 left-4 bg-white px-3 py-1 text-[10px] uppercase tracking-tighter">Original Space</span>
+                </div>
+                <h3 class="text-xl">Water Mill Estate Kitchen</h3>
+                <p class="text-sm text-gray-500 mt-2 italic text-sm">Full gut renovation with custom marble and hand-built cabinetry.</p>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="relative overflow-hidden mb-4">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0bbc2a6c3?auto=format&fit=crop&w=800&q=80" alt="Living Room After" class="w-full">
+                    <span class="absolute top-4 left-4 bg-black text-white px-3 py-1 text-[10px] uppercase tracking-tighter">Transformation</span>
+                </div>
+                <h3 class="text-xl">Sagaponack Oceanfront Deck</h3>
+                <p class="text-sm text-gray-500 mt-2 italic text-sm">Ipe wood expansion with seamless glass railing and outdoor kitchen.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-stone-100 py-24 px-6">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-4xl mb-8 font-serif">Plan Your Renovation</h2>
+            <form class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <input type="text" placeholder="Full Name" class="w-full p-4 border border-gray-300 focus:outline-none focus:border-black">
+                    <input type="text" placeholder="Project Location (e.g. Bridgehampton)" class="w-full p-4 border border-gray-300 focus:outline-none focus:border-black">
+                </div>
+                <input type="email" placeholder="Email Address" class="w-full p-4 border border-gray-300 focus:outline-none focus:border-black">
+                <textarea rows="4" placeholder="Briefly describe your vision..." class="w-full p-4 border border-gray-300 focus:outline-none focus:border-black"></textarea>
+                <button class="bg-black text-white px-12 py-5 uppercase text-xs tracking-widest hover:bg-stone-800 transition">Request a Private Consultation</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-16 px-10 bg-white border-t border-gray-100">
+        <div class="grid md:grid-cols-3 gap-10">
+            <div>
+                <p class="text-sm font-bold uppercase mb-4 tracking-widest">Southampton Remodelers</p>
+                <p class="text-xs text-gray-400 leading-loose">Specializing in historic restoration, modern kitchen design, and luxury bathroom remodeling across the East End of Long Island.</p>
+            </div>
+            <div>
+                <p class="text-sm font-bold uppercase mb-4 tracking-widest">Service Areas</p>
+                <ul class="text-xs text-gray-500 grid grid-cols-2 gap-2">
+                    <li><a href="#" class="hover:text-black">Southampton Village</a></li>
+                    <li><a href="#" class="hover:text-black">East Hampton Village</a></li>
+                    <li><a href="#" class="hover:text-black">Bridgehampton</a></li>
+                    <li><a href="#" class="hover:text-black">Sagaponack</a></li>
+                    <li><a href="#" class="hover:text-black">Water Mill</a></li>
+                    <li><a href="#" class="hover:text-black">Amagansett</a></li>
+                    <li><a href="#" class="hover:text-black">Montauk</a></li>
+                    <li><a href="#" class="hover:text-black">Sag Harbor</a></li>
+                </ul>
+            </div>
+            <div class="text-right">
+                <p class="text-xs tracking-widest text-gray-400 uppercase">Contact</p>
+                <p class="text-xl font-serif mt-2">631.555.0199</p>
+                <p class="text-xs text-gray-400 mt-4">© 2025 Southampton Remodelers LLC</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Luxury Home Remodeling",
+  "provider": {
+    "@type": "LocalBusiness",
+    "name": "Southampton Remodelers",
+    "areaServed": [
+      {"@type": "City", "name": "Bridgehampton"},
+      {"@type": "City", "name": "Water Mill"},
+      {"@type": "City", "name": "Sagaponack"}
+    ],
+    "priceRange": "$$$$"
+  },
+  "description": "High-end home renovations and remodeling in Bridgehampton, NY."
+}
+</script><section class="py-20 bg-white">
+    <div class="max-w-5xl mx-auto px-6">
+        <div class="text-center mb-12">
+            <span class="text-xs uppercase tracking-[0.3em] text-gray-400">Featured Transformation</span>
+            <h2 class="text-3xl md:text-5xl mt-2">Sagaponack Estate Kitchen</h2>
+        </div>
+
+        <div class="relative w-full aspect-video overflow-hidden shadow-2xl group cursor-ew-resize" id="slider-container">
+            <img src="https://images.unsplash.com/photo-1556912177-c54030639a60?auto=format&fit=crop&w=1600&q=80" 
+                 alt="After Renovation" class="absolute inset-0 w-full h-full object-cover">
+            
+            <div id="before-image" class="absolute inset-0 w-1/2 overflow-hidden border-r-2 border-white shadow-xl">
+                <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1600&q=80" 
+                     alt="Before Renovation" class="absolute inset-0 w-full h-full object-cover grayscale">
+                <span class="absolute bottom-4 left-4 bg-black/50 text-white px-3 py-1 text-[10px] uppercase">Original 2004 Structure</span>
+            </div>
+
+            <div id="slider-handle" class="absolute top-0 bottom-0 left-1/2 w-1 bg-white flex items-center justify-center -translate-x-1/2">
+                <div class="w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 8 4 4-4 4M6 8l-4 4 4 4"/></svg>
+                </div>
+            </div>
+            
+            <span class="absolute bottom-4 right-4 bg-white/90 text-black px-3 py-1 text-[10px] uppercase font-bold tracking-tighter">The Modern Revival</span>
+        </div>
+    </div>
+</section>
+
+<script>
+    const container = document.getElementById('slider-container');
+    const beforeImg = document.getElementById('before-image');
+    const handle = document.getElementById('slider-handle');
+
+    const moveSlider = (e) => {
+        let x = e.type === 'touchmove' ? e.touches[0].clientX : e.clientX;
+        let rect = container.getBoundingClientRect();
+        let position = ((x - rect.left) / rect.width) * 100;
+
+        if (position >= 0 && position <= 100) {
+            beforeImg.style.width = position + '%';
+            handle.style.left = position + '%';
+        }
+    };
+
+    container.addEventListener('mousemove', moveSlider);
+    container.addEventListener('touchmove', moveSlider);
+</script><section class="py-24 bg-stone-50 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 lg:px-20">
+        <div class="flex flex-col lg:flex-row items-center gap-16">
+            
+            <div class="w-full lg:w-1/2 relative">
+                <div class="border border-stone-300 p-4 transform translate-x-4 translate-y-4">
+                    <img src="https://images.unsplash.com/photo-1541604193435-22287d32c2c2?auto=format&fit=crop&w=800&q=80" 
+                         alt="Luxury Architectural Detail" 
+                         class="w-full h-[600px] object-cover grayscale hover:grayscale-0 transition duration-700">
+                </div>
+                <div class="absolute -bottom-8 -left-8 bg-black text-white p-8 hidden md:block">
+                    <p class="text-3xl font-serif italic">Est. 2010</p>
+                    <p class="text-[10px] uppercase tracking-widest mt-2">Southampton & East Hampton</p>
+                </div>
+            </div>
+
+            <div class="w-full lg:w-1/2 space-y-8">
+                <h2 class="text-4xl md:text-5xl font-serif leading-tight">Crafting the Legacy of the East End.</h2>
+                <p class="text-lg text-stone-600 leading-relaxed font-light">
+                    Southampton Remodelers is more than a construction firm. We are a specialized collective of master builders, project managers, and artisans dedicated to the unique architectural landscape of the South Fork. 
+                </p>
+                <p class="text-stone-600 leading-relaxed">
+                    Our process is designed for the New York professional. We prioritize clear communication, rigorous scheduling, and an obsessive attention to detail that mirrors the standards of the world’s most demanding design houses.
+                </p>
+                
+                <div class="pt-6 grid grid-cols-2 gap-8 border-t border-stone-200">
+                    <div>
+                        <h4 class="font-bold text-sm uppercase tracking-tighter">Township Expertise</h4>
+                        <p class="text-xs text-stone-500 mt-2">Full mastery of DEC, Conservation, and Village Board requirements.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sm uppercase tracking-tighter">NYC Collaboration</h4>
+                        <p class="text-xs text-stone-500 mt-2">Seamless integration with Manhattan-based design and architectural teams.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section><section class="bg-[#1a1a1a] text-stone-400 py-16 border-t border-stone-800">
+    <div class="max-w-7xl mx-auto px-6 lg:px-20">
+        <div class="mb-10">
+            <h3 class="text-white text-sm uppercase tracking-[0.3em] mb-2">Our Service Enclave</h3>
+            <p class="text-xs max-w-xl">Providing elite architectural remodeling and estate management across the twin townships of the South Fork.</p>
+        </div>
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-12">
+            <div>
+                <h4 class="text-stone-200 text-xs font-bold uppercase mb-4 tracking-widest">Southampton Township</h4>
+                <ul class="space-y-2 text-[11px] uppercase tracking-tighter">
+                    <li><a href="/southampton-village" class="hover:text-white transition">Southampton Village</a></li>
+                    <li><a href="/bridgehampton" class="hover:text-white transition">Bridgehampton</a></li>
+                    <li><a href="/sag-harbor" class="hover:text-white transition">Sag Harbor</a></li>
+                    <li><a href="/water-mill" class="hover:text-white transition">Water Mill</a></li>
+                    <li><a href="/sagaponack" class="hover:text-white transition">Sagaponack</a></li>
+                    <li><a href="/westhampton-beach" class="hover:text-white transition">Westhampton Beach</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-stone-200 text-xs font-bold uppercase mb-4 tracking-widest">East Hampton Township</h4>
+                <ul class="space-y-2 text-[11px] uppercase tracking-tighter">
+                    <li><a href="/east-hampton-village" class="hover:text-white transition">East Hampton Village</a></li>
+                    <li><a href="/amagansett" class="hover:text-white transition">Amagansett</a></li>
+                    <li><a href="/montauk" class="hover:text-white transition">Montauk</a></li>
+                    <li><a href="/wainscott" class="hover:text-white transition">Wainscott</a></li>
+                    <li><a href="/springs" class="hover:text-white transition">The Springs</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-stone-200 text-xs font-bold uppercase mb-4 tracking-widest">Local Hamlets</h4>
+                <ul class="space-y-2 text-[11px] uppercase tracking-tighter">
+                    <li><a href="/north-sea" class="hover:text-white transition">North Sea</a></li>
+                    <li><a href="/noyack" class="hover:text-white transition">Noyack</a></li>
+                    <li><a href="/quogue" class="hover:text-white transition">Quogue / East Quogue</a></li>
+                    <li><a href="/shinnecock-hills" class="hover:text-white transition">Shinnecock Hills</a></li>
+                    <li><a href="/tuckahoe" class="hover:text-white transition">Tuckahoe</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-stone-200 text-xs font-bold uppercase mb-4 tracking-widest">Project Planning</h4>
+                <ul class="space-y-2 text-[11px] uppercase tracking-tighter">
+                    <li><a href="#contact" class="hover:text-white transition italic">Schedule Site Visit</a></li>
+                    <li><a href="/nyc-architect-collaboration" class="hover:text-white transition">Architect Collaboration</a></li>
+                    <li><a href="/permit-management" class="hover:text-white transition">Township Permit Services</a></li>
+                    <li><a href="/estate-maintenance" class="hover:text-white transition">Post-Build Maintenance</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
